@@ -1,0 +1,18 @@
+import React from "react";
+import WellnessAppPrototype from "./WellnessAppPrototype";
+
+export default function App() {
+  return (
+    <div className="min-h-screen bg-gray-100 p-6">
+      <WellnessAppPrototype />
+    </div>
+  );
+}
+export default {
+  content: ["./index.html", "./src/**/*.{js,jsx}"],
+  theme: { extend: {} },
+  plugins: [],
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
